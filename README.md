@@ -13,7 +13,7 @@ Um sistema de adoção e doação de gatos e cachorros, feito em Java e executad
 |------|-----------|
 | Joice da Rosa Araujo | 26204061|
 | Lorenzo Neves | **[PREENCHER]** |
-| Alice | **[PREENCHER]** |
+| Alice Moreira | 22204052 |
 
 Bacharelado em Engenharia de Software, PUCRS.
 
@@ -30,7 +30,7 @@ Bacharelado em Engenharia de Software, PUCRS.
 
 ---
 
-## 2. Descrição geral do sistema
+## 1. Descrição geral do sistema
 
 O **Adoption** conecta pessoas que querem adotar um gato ou um cachorro com os animais que estão disponíveis. Desde o começo decidimos que o sistema seria voltado ao **usuário comum**, e não a ONGs ou abrigos: a própria pessoa cria seu perfil, conta o que procura num animal e adota. Se um dia não puder mais ficar com o bichinho, pode devolvê-lo ao catálogo (doação), e ele volta a ficar disponível para outra família.
 
@@ -73,7 +73,7 @@ Sul     1 1 . 1
 Em seguida o programa pede uma zona e uma coluna, e lista os animais daquela posição.
 
 
-## 3. Diagrama de classes e composição entre as classes
+## 2. Diagrama de classes e composição entre as classes
 
 ![Diagrama de classes do Adoption](docs/diagrama_de_classes.png)
 
@@ -107,7 +107,7 @@ A composição foi o que justificou manter a ficha como uma classe própria, em 
 
 ---
 
-## 4. Fontes de consulta
+## 3. Fontes de consulta
 
 - Make a README, guia de estrutura de README: <https://www.makeareadme.com/>
 - UML Diagrams, visão geral de diagramas de classes (composição, agregação, dependência): <https://www.uml-diagrams.org/class-diagrams-overview.html>
@@ -117,7 +117,7 @@ A composição foi o que justificou manter a ficha como uma classe própria, em 
 
 ---
 
-## 5. Uso de inteligência artificial
+## 4. Uso de inteligência artificial
 
 Usamos o **Claude**, da Anthropic ([claude.ai](https://claude.ai)), em conversas de chat. Preferimos ser transparentes sobre como, porque o uso de IA foi uma das partes do trabalho que mais nos fez pensar.
 
@@ -133,7 +133,7 @@ A IA nos ajudou mais a **pensar** do que a **entregar**: perguntas como "isso de
 
 ---
 
-## 6. Dificuldades encontradas e como foram superadas
+## 5. Dificuldades encontradas e como foram superadas
 
 | Dificuldade | Como superamos |
 |-------------|----------------|
@@ -145,7 +145,7 @@ A IA nos ajudou mais a **pensar** do que a **entregar**: perguntas como "isso de
 
 ---
 
-## 7. Divisão de tarefas entre os integrantes
+## 6. Divisão de tarefas entre os integrantes
 
 Trabalhamos assim: no início, **dividimos as classes entre os integrantes**, e cada pessoa ficou responsável por uma classe e por todas as funcionalidades que pertenciam a ela. Isso deu um ponto de partida claro e evitou que todo mundo mexesse no mesmo lugar ao mesmo tempo.
 
@@ -188,7 +188,7 @@ Ligações com o resto do programa:
 
 ---
 
-| Alice | `Usuario`: pessoa que usa o sistema. |
+| Alice Moreira |  `Usuario`: pessoa que usa o sistema. |
 Possui os atributos: nome, ano de nascimento, telefone, tipo de moradia e a localização no mapa (uma matriz `int[3][4]`). 
 Guarda também as **sete preferências** usadas na recomendação (`prefTipo`, `prefRaca`, `prefCor`, `prefPorte`, `prefFaixaEtaria`, `prefMoradia` e `prefPerto`) e o **histórico**, em dois vetores de `Animal`: `adotados` e `doados`, cada um com seu contador (`qtdAdotados` e `qtdDoados`). Todas as preferências começam com o valor `"0"`, que significa "sem preferência".
 
@@ -212,7 +212,7 @@ O **diagrama de classes** também foi refeito por todos: analisamos o código fi
 
 ---
 
-## 8. Lições aprendidas
+## 7. Lições aprendidas
 
 ### O que o projeto nos ensinou
 
