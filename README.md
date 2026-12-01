@@ -1,4 +1,3 @@
-[README (1).md](https://github.com/user-attachments/files/35654103/README.1.md)
 # 🐾 Adoption
 
 Um sistema de adoção e doação de gatos e cachorros, feito em Java e executado no console. A ideia nasceu de uma pergunta simples: e se adotar um animal fosse tão fácil quanto escolher o que você procura e deixar o programa mostrar quem combina mais com você?
