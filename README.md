@@ -12,7 +12,7 @@ Um sistema de adoção e doação de gatos e cachorros, feito em Java e executad
 | Nome | Matrícula |
 |------|-----------|
 | Joice da Rosa Araujo | 26204061|
-| Lorenzo Neves | **[PREENCHER]** |
+| Lorenzo Neves | **26103920** |
 | Alice Moreira | 22204052 |
 
 Bacharelado em Engenharia de Software, PUCRS.
