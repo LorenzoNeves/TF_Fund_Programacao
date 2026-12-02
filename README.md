@@ -75,8 +75,7 @@ Em seguida o programa pede uma zona e uma coluna, e lista os animais daquela pos
 
 ## 2. Diagrama de classes e composição entre as classes
 
-![Diagrama de classes do Adoption]
-<img width="1439" height="1020" alt="WhatsApp Image 2026-12-02 at 02 08 10" src="https://github.com/user-attachments/assets/4518ed02-9cf8-4641-b050-b30ac3c1bb11" />
+<img width="1239" height="920" alt="WhatsApp Image 2026-12-02 at 02 08 10" src="https://github.com/user-attachments/assets/4518ed02-9cf8-4641-b050-b30ac3c1bb11" />
 
 Durante o trabalho fizemos diagramas rascunho, mas o que aparece acima foi **refeito por todos nós no final**, depois de analisarmos juntos o código pronto. Foi um exercício mais útil do que parece: várias coisas que tínhamos desenhado no começo já não existiam mais (como a classe `Atividade`), e outras tinham surgido no caminho (como as funções de localização). Passar o código para o diagrama nos obrigou a conferir se o que desenhamos era mesmo o que tínhamos programado. A versão final foi desenhada com o Graphviz.
 
